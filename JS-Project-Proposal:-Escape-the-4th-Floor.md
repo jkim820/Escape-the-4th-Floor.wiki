@@ -29,6 +29,8 @@ This game will also include:
 
 This game will consist of a single screen game board with nav links underneath to the creator's Github, LinkedIn, and personal website. On the left will have a modal of directions of how to play. On the right will have a button to restart the game and also a music toggle for on/off.
 
+![Framework](images/wireframe.png)
+
 ### Implementation Timeline
 
 Day 1: Brainstorm a storyline of what will be needed to escape, in terms of tasks necessary to complete, items to populate in the game, which items clickable, and challenges to post on the modal. Research and add images to an images folder in order to populate and css the placements.
