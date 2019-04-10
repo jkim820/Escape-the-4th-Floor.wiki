@@ -39,4 +39,4 @@ Day 2: Create files to implement game logic as well as the background grid to tr
 
 Day 4: Implement logic for lock animation to be able to open the door to exit the room.
 
-Day 5: Create splash page and endgame display. Create buttons to restart the game and to toggle music
+Day 5: Create splash page and endgame display. Create buttons to restart the game and to toggle music.
